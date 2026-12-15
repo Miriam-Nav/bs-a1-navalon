@@ -1,0 +1,15 @@
+<!-- Sección de actividades con rejilla responsive -->
+<section id="actividades" class="py-5">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Nuestras actividades</h2>
+
+    <!-- Recorre las actividades con @for: 1 por fila en móvil, 2 en tablet y 3 en escritorio -->
+    <div class="row g-4">
+      @for (actividad of actividades; track actividad.id) {
+      <div class="col-12 col-md-6 col-lg-4">
+        <app-actividad-card [actividad]="actividad" />
+      </div>
+      }
+    </div>
+  </div>
+</section>
