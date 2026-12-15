@@ -1,0 +1,22 @@
+<!-- Equipo de monitores -->
+<section id="monitores" class="py-5">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Equipo de monitores</h2>
+
+    <!-- 1 monitor por fila en móvil, 2 en tablet y 4 en escritorio -->
+    <div class="row g-4">
+      @for (monitor of monitores; track monitor.id) {
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 text-center p-3">
+          <img [src]="monitor.foto" [alt]="monitor.nombre" class="rounded-circle object-fit-cover mx-auto mb-3"
+            width="120" height="120" />
+          <div class="card-body p-0">
+            <h3 class="h5 fw-bold mb-1">{{ monitor.nombre }}</h3>
+            <p class="text-primary small mb-0">{{ monitor.especialidad }}</p>
+          </div>
+        </div>
+      </div>
+      }
+    </div>
+  </div>
+</section>

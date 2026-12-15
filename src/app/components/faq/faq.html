@@ -1,0 +1,27 @@
+<!-- Sección de preguntas frecuentes -->
+<section id="faq" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Preguntas frecuentes</h2>
+
+    <div class="accordion" id="acordeonFaq">
+      <!-- Recorre las preguntas asignando ids dinámicos a cada panel -->
+      @for (item of preguntas; track item.id; let first = $first) {
+      <div class="accordion-item">
+        <h3 class="accordion-header" [id]="'heading' + item.id">
+          <button class="accordion-button" [class.collapsed]="!first" type="button" data-bs-toggle="collapse"
+            [attr.data-bs-target]="'#collapse' + item.id" [attr.aria-expanded]="first"
+            [attr.aria-controls]="'collapse' + item.id">
+            {{ item.pregunta }}
+          </button>
+        </h3>
+        <div [id]="'collapse' + item.id" class="accordion-collapse collapse" [class.show]="first"
+          [attr.aria-labelledby]="'heading' + item.id" data-bs-parent="#acordeonFaq">
+          <div class="accordion-body text-muted">
+            {{ item.respuesta }}
+          </div>
+        </div>
+      </div>
+      }
+    </div>
+  </div>
+</section>
