@@ -1,0 +1,6 @@
+/* Deja los enlaces en blanco y los cambia a gris suave al pasar el ratón */
+.navbar-dark {
+  --bs-navbar-color: #ffffff;
+  --bs-navbar-hover-color: rgba(255, 255, 255, 0.65);
+  --bs-navbar-active-color: #ffffff;
+}

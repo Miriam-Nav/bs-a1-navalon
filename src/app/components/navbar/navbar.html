@@ -1,0 +1,61 @@
+<!-- Barra de navegación azul deportiva con menú desplegable de actividades -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+  <div class="container">
+    <!-- Muestra el icono amarillo y el nombre del club -->
+    <a class="navbar-brand fw-bold" href="#inicio">
+      <i class="bi bi-trophy-fill text-warning me-2"></i>CD Ribera
+    </a>
+
+    <!-- Muestra el botón hamburguesa en móvil -->
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#menuClub"
+      aria-controls="menuClub"
+      aria-expanded="false"
+      aria-label="Abrir menú de navegación"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Agrupa los enlaces y el menú desplegable -->
+    <div class="collapse navbar-collapse" id="menuClub">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#inicio">Inicio</a>
+        </li>
+
+        <!-- Muestra el desplegable con las actividades del club -->
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle"
+            href="#actividades"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Actividades
+          </a>
+          <ul class="dropdown-menu">
+            @for (actividad of actividades; track actividad) {
+              <li>
+                <a class="dropdown-item" href="#actividades">{{ actividad }}</a>
+              </li>
+            }
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#horarios">Horarios</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#monitores">Monitores</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contacto">Contacto</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
